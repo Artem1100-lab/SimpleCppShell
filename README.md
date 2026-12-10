@@ -1,0 +1,19 @@
+# SimpleCppShell
+
+A simple command-line shell written in C++.
+
+## About
+
+SimpleCppShell is a personal learning project created to improve my C++ programming skills and explore how command-line shells work.
+
+This project is still a work in progress, and its code may not be the most optimized or well-structured. However, you're welcome to explore it, learn from it, modify it, and use it in your own projects.
+
+## Compatibility
+
+- **Operating System:** Windows
+- **Language:** C++
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
