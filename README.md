@@ -13,6 +13,14 @@ This project is still a work in progress, and its code may not be the most optim
 - **Operating System:** Windows
 - **Language:** C++
 
+## Project Structure
+
+- `Executor.cpp` — program entry point.
+- `Lexer.cpp` / `Lexer.h` — lexical analysis.
+- `Parser.cpp` / `Parser.h` — command parsing.
+- `Commands.cpp` / `Commands.h` — command implementations.
+- `.sln` / `.vcxproj` — Visual Studio solution and project files.
+
 ## License
 
 This project is licensed under the MIT License.
