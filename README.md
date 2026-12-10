@@ -15,6 +15,9 @@ This project is still a work in progress, and its code may not be the most optim
 
 ## Project Structure
 
+- `scr` — C++ files.
+- `include` — h files.
+
 - `Executor.cpp` — program entry point.
 - `Lexer.cpp` / `Lexer.h` — lexical analysis.
 - `Parser.cpp` / `Parser.h` — command parsing.
