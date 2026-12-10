@@ -17,3 +17,9 @@ This project is still a work in progress, and its code may not be the most optim
 
 This project is licensed under the MIT License.
 See the [LICENSE](LICENSE) file for details.
+
+## Security Notice
+
+This application is not digitally signed. As a result, Windows or antivirus software may display security warnings when downloading or running it.
+
+This is expected for an unsigned application. Please use caution and review the source code before running it.
