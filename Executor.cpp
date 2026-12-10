@@ -5,7 +5,11 @@
 
 int main() {
     std::string inputUser;
-    std::getline(std::cin, inputUser);
-    Lexer(inputUser);
-    Parser();
+    while (true)
+    {
+        inputUser.clear();
+        std::getline(std::cin, inputUser);
+        Lexer(inputUser);
+        Parser();
+    }
 }

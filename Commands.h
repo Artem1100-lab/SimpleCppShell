@@ -4,12 +4,13 @@
 #include <string>
 #include <vector>
 
-void print(std::vector<std::string> args);
-
 struct Command
 {
     std::string name;
-    void (*function)(std::vector<std::string>);
+    void (*function)(const std::vector<std::string>&);
 };
 
-extern Command commands[1];
+void print(const std::vector<std::string>& args);
+void help(const std::vector<std::string>& args);
+
+extern Command commands[3];

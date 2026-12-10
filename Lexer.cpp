@@ -5,6 +5,8 @@ std::vector<Token> Tokens;
 
 void Lexer(std::string& input)
 {
+	Tokens.clear();
+
 	for (size_t i = 0; i < input.size(); i++)
 	{
 		if (std::isalpha(input[i])) {
