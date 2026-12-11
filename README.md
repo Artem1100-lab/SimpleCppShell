@@ -10,14 +10,15 @@ This project is still a work in progress, and its code may not be the most optim
 
 ## Compatibility
 
-- **Operating System:** Windows
-- **Language:** C++
+- **Operating System:** Windows 11 (tested on version 26H2, build 26300). As a 32-bit (x86) application, it may also run on older Windows versions (such as Windows 10, 8.1, 7), but this has not been tested.
+- **Language:** C++ (C++ 14)
+- **Program architecture:** x86
 
 ## Project Structure
 
 - `scr` — C++ files.
-- `include` — h files.
-
+- `include` — h. files.
+---
 - `Executor.cpp` — program entry point.
 - `Lexer.cpp` / `Lexer.h` — lexical analysis.
 - `Parser.cpp` / `Parser.h` — command parsing.
